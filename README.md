@@ -41,7 +41,7 @@ PATRONUS_API_KEY=your_patronus_api_key_here
 To run the NewsAgent crew, execute from the project root:
 
 ```bash
-cd /home/renegarcia/Documents/ai-agent/news_agent
+cd /your_file_path/ai-agent/news_agent
 PYTHONPATH=src python3 -m news_agent.main
 ```
 
@@ -60,14 +60,4 @@ The NewsAgent Crew consists of three specialized AI agents:
 - **Writer**: Transforms research into engaging newsletter content with quality evaluation
 - **Reviewer**: Performs editorial review with final quality assessment using PatronusEvalTool
 
-Each agent operates sequentially, ensuring comprehensive content development and quality control.
-
-## Support
-
-For support, questions, or feedback regarding the NewsAgent Crew or crewAI:
-- Visit our [documentation](https://docs.crewai.com)
-- Reach out to us through our [GitHub repository](https://github.com/joaomdmoura/crewai)
-- [Join our Discord](https://discord.com/invite/X4JWnZnxPb)
-- [Chat with our docs](https://chatg.pt/DWjSBZn)
-
-Let's create wonders together with the power and simplicity of crewAI.
+Each agent operates sequentially, ensuring comprehensive content
