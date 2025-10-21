@@ -1,0 +1,29 @@
+research_task:
+  description: >
+    Conduct in-depth research about {topic} for the upcoming newsletter edition.
+    Gather the most relevant, accurate, and up-to-date information available in {current_year}.
+    Focus on key trends, recent breakthroughs, data-driven insights, and expert opinions.
+  expected_output: >
+    A list of 10 concise bullet points highlighting the most relevant and interesting findings about {topic},
+    ready to be used by the newsletter writer for content creation.
+  agent: researcher
+
+writing_task:
+  description: >
+    Review the research summary provided by the researcher and transform it into engaging newsletter content.
+    Each bullet point should be expanded into a compelling, well-written section with a smooth narrative flow.
+    The tone should be informative, approachable, and suited for a professional newsletter audience.
+  expected_output: >
+    A structured newsletter draft in markdown format, containing an introduction, detailed sections for each key point,
+    and a short conclusion or takeaway. Avoid using markdown code fences ('```').
+  agent: writer
+
+review_task:
+  description: >
+    Review the newsletter draft written by the writer. Check for clarity, coherence, accuracy, tone consistency,
+    and grammatical correctness. Ensure that all information aligns with the original research findings and meets
+    the newsletter’s editorial standards.
+  expected_output: >
+    A polished and refined version of the newsletter, ready for publication.
+    Include brief reviewer comments or suggested improvements where applicable.
+  agent: reviewer
